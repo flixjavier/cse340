@@ -1,0 +1,30 @@
+/* ******************************************
+ * This is the application server
+ * ******************************************/
+
+const express = require('express');
+const app = express();
+
+/* ******************************************
+ * Server host name and port
+ * ***************************************** */
+
+const HOST = 'localhost';
+const PORT = 3000;
+
+/* ***********************
+* Log statement to confirm server operation
+* *********************** */
+
+app.listen(PORT, () => {
+  console.log(`trial app listening on http://${HOST}:${PORT}`);
+});
+
+/* ******************************************
+ * Default GET route
+ * ***************************************** */
+
+app.get('/', (req, res) => {
+  res.send('Hello World!');
+});
+
